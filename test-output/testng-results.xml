@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-21T11:03:39 IST" name="Default suite" finished-at="2026-04-21T11:05:01 IST" duration-ms="81883">
+    <groups>
+    </groups>
+    <test started-at="2026-04-21T11:03:39 IST" name="Default test" finished-at="2026-04-21T11:05:01 IST" duration-ms="81883">
+      <class name="testcases.NewTest">
+        <test-method is-config="true" signature="initialise()[pri:0, instance:testcases.NewTest@815b41f]" started-at="2026-04-21T11:03:39 IST" name="initialise" finished-at="2026-04-21T11:03:40 IST" duration-ms="536" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialise -->
+        <test-method signature="createDriver()[pri:0, instance:testcases.NewTest@815b41f]" started-at="2026-04-21T11:03:40 IST" name="createDriver" finished-at="2026-04-21T11:04:04 IST" duration-ms="24147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createDriver -->
+        <test-method signature="validatePage()[pri:1, instance:testcases.NewTest@815b41f]" started-at="2026-04-21T11:04:04 IST" name="validatePage" finished-at="2026-04-21T11:04:05 IST" duration-ms="624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatePage -->
+        <test-method signature="searchProduct()[pri:0, instance:testcases.NewTest@815b41f]" started-at="2026-04-21T11:04:05 IST" name="searchProduct" finished-at="2026-04-21T11:04:27 IST" depends-on-methods="testcases.NewTest.validatePage" duration-ms="22049" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProduct -->
+        <test-method signature="selectAndAddToCart()[pri:0, instance:testcases.NewTest@815b41f]" started-at="2026-04-21T11:04:27 IST" name="selectAndAddToCart" finished-at="2026-04-21T11:04:48 IST" depends-on-methods="testcases.NewTest.searchProduct" duration-ms="21176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectAndAddToCart -->
+        <test-method is-config="true" signature="exitBrowser()[pri:0, instance:testcases.NewTest@815b41f]" started-at="2026-04-21T11:04:48 IST" name="exitBrowser" finished-at="2026-04-21T11:05:01 IST" duration-ms="13297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- exitBrowser -->
+      </class> <!-- testcases.NewTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
